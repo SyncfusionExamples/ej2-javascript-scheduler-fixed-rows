@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dispatch Board – JavaScript Scheduler Fixed Rows</title>
+    <!-- Syncfusion Tailwind 3 theme (includes Scheduler styles) -->
+    <link href="https://cdn.syncfusion.com/ej2/35.2.15/tailwind3.css" rel="stylesheet">
+    <link href="index.css" rel="stylesheet">
+    <!-- Syncfusion Essential JS 2 scripts -->
+    <script src="https://cdn.syncfusion.com/ej2/35.2.15/dist/ej2.min.js"></script>
+</head>
+<body>
+    <div class="dispatch-board">
+        <h2>Technician dispatch board</h2>
+        <div class="board-toolbar">
+            <span id="pinned-badge" class="pinned-badge">Pinned: 0</span>
+            <span id="pin-message" class="pin-message" role="status" aria-live="polite"></span>
+        </div>
+        <div id="Schedule"></div>
+    </div>
+    <script src="datasource.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

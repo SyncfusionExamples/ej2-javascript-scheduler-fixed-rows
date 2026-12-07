@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+
+.dispatch-board {
+    padding: 16px;
+}
+
+.dispatch-board h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+}
+
+/* Toolbar with the pinned badge and messages */
+.board-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    min-height: 28px;
+}
+
+.pinned-badge {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #fff4e0;
+    color: #8a5a00;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pin-message {
+    font-size: 13px;
+    color: #b42318;
+}
+
+/* Resource header template */
+.tech-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tech-pin {
+    border: none;
+    background: transparent;
+    padding: 2px;
+    font-size: 18px;
+    line-height: 1;
+    color: #b0b4ba;
+    cursor: pointer;
+}
+
+.tech-pin.pinned {
+    color: #f5a623;
+}
+
+.tech-pin:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.tech-pin:focus-visible {
+    outline: 2px solid #357cd2;
+    border-radius: 4px;
+}
+
+.tech-avatar {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 600;
+}
+
+.tech-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+    min-width: 0;
+}
+
+.tech-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.tech-role {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Wider resource column for the two-line header */
+.e-schedule .e-timeline-view .e-resource-left-td,
+.e-schedule .e-timeline-month-view .e-resource-left-td {
+    width: 240px;
+}
+
+/* Team rows in the multi-level variant */
+.team-header .tech-name {
+    font-size: 15px;
+}
+
+/* Custom separator between pinned and scrolling rows */
+.sep-panel {
+    padding: 3px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #8a5a00;
+    background: #fff4e0;
+    border-bottom: 2px solid #f5a623;
+}
+
+.sep-time {
+    height: 100%;
+    min-height: 22px;
+    background: #fff4e0;
+    border-bottom: 2px solid #f5a623;
+    box-sizing: border-box;
+}
+
+/* Backlog row in the backlog variant */
+.backlog-header .tech-avatar {
+    border-radius: 8px;
+    font-size: 16px;
+}
